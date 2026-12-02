@@ -1,0 +1,9 @@
+# Environment variables and secrets
+.env
+.env.*
+
+# Rust build artifacts
+target/
+
+# Environment files
+*.env
